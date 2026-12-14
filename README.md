@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hyperlocal Flood Prediction
 
 A complete, conventional machine-learning project using **Logistic Regression, K-Nearest Neighbors (KNN), and Decision Tree only**. It treats the four tags in `risk_labels` as a multi-label classification target. No XGBoost or Random Forest is included.
@@ -56,3 +57,6 @@ Open the local URL shown in the terminal. The application requires a successfull
 - The map currently marks the entered coordinate; it is not a flood extent map or live GIS hazard layer.
 - Use a spatially separated validation/test strategy for final research evaluation if rows from nearby locations are correlated. Random splitting can overstate generalization to unseen neighborhoods.
 - This project is an academic prototype, not an operational emergency-warning service.
+=======
+# Hyperlocal_Flood_Prediction
+>>>>>>> 2c05a3ebaf7e304f1c44462f17a48890535ba9bc
