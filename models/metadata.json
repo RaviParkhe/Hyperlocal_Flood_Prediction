@@ -1,0 +1,26 @@
+{
+  "best_model": "Decision Tree",
+  "features": [
+    "latitude",
+    "longitude",
+    "elevation_m",
+    "drainage_density_km_per_km2",
+    "storm_drain_proximity_m",
+    "historical_rainfall_intensity_mm_hr",
+    "return_period_years",
+    "city_name",
+    "admin_ward",
+    "catchment_id",
+    "dem_source",
+    "land_use",
+    "soil_group",
+    "storm_drain_type",
+    "rainfall_source"
+  ],
+  "targets": [
+    "low_lying",
+    "extreme_rain_history",
+    "ponding_hotspot",
+    "sparse_drainage"
+  ]
+}
